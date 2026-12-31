@@ -8,7 +8,7 @@ Research notes, expository papers, and software projects spanning **Mathematics 
 ---
 
 ### Areas of Focus
-- **Mathematics · Physics**
+- ***Mathematics · Physics***
 
   - [Hodge Theory Notes](https://github.com/jhune-yim/Hodge_Theory_Notes)
     - [Notes on Analytification, GAGA, Kähler Identities, and Lefschetz Theory](https://github.com/jhune-yim/Hodge_Theory_Notes/blob/main/gaga_kahler_lefschetz.pdf)
@@ -18,11 +18,11 @@ Research notes, expository papers, and software projects spanning **Mathematics 
 
   - [Monotone Derivatives Are Continuous](https://github.com/jhune-yim/Monotone_derivatives_are_continuous)
 
-- **Philosophy · Economics · Public Policy · Law**
+- ***Philosophy · Economics · Public Policy · Law***
 
   - [Mean and Median Income: What Their Gap Reveals About Inequality](https://github.com/jhune-yim/gdp_inequality)
 
-- **Stochastics · Computer Science · AI**
+- ***Stochastics · Computer Science · AI***
 
   - [Moments and Fisher Information](https://github.com/jhune-yim/Moments_and_Fisher_Information)
 
