@@ -1,5 +1,5 @@
-## [Jhune Yim]
-[email: jhune_yim@protonmail.com]
+## Jhune Yim
+email: jhune_yim@protonmail.com
 
 Research notes, expository papers, and software projects spanning **Mathematics · Physics**, **Philosophy · Economics · Public Policy · Law**, and **Stochastics · Computer Science · AI**.
 
